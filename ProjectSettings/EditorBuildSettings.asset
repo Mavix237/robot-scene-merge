@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+<<<<<<< HEAD
+<<<<<<< Updated upstream
+    path: Assets/Scenes/MR Base.unity
+    guid: 3408ad744d7ff864896af36cd5fe004c
+=======
+    path: Assets/Scenes/MRTest.unity
+    guid: 17bd03678235c064688c2011b34cad66
+  - enabled: 1
+    path: Assets/Scenes/DestructibleTest.unity
+    guid: 81a92fc4c26b3b1419e634ca62a6a581
+>>>>>>> Stashed changes
+=======
+    path: Assets/Scenes/DestructibleTest.unity
+    guid: 81a92fc4c26b3b1419e634ca62a6a581
+>>>>>>> cb772e7a3c7c2167e9ea1c9e4059816728614d54
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: fc1814bf6d388b74b9dbb7aca0466fb7, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 88a6f497d3c7e9e41b9f4cbb8900c99d, type: 2}

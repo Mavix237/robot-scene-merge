@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+<<<<<<< HEAD
+  tags:
+  - Hand
+=======
+  tags: []
+>>>>>>> cb772e7a3c7c2167e9ea1c9e4059816728614d54
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Drone
+  - Water
+  - UI
+<<<<<<< HEAD
+  - Debris
+=======
+  - enemy
+>>>>>>> cb772e7a3c7c2167e9ea1c9e4059816728614d54
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Light Layer 1
+  - Light Layer 2
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7
+  m_MigratedRenderPipelines: []
